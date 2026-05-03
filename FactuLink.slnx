@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FactuLink/FactuLink.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FactuLink.Tests/FactuLink.Tests.csproj" />
+  </Folder>
+</Solution>

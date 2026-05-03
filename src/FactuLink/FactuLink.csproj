@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <RootNamespace>FactuLink</RootNamespace>
+    <AssemblyName>FactuLink</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+
+    <!-- NuGet metadata -->
+    <PackageId>FactuLink</PackageId>
+    <Version>0.2.0</Version>
+    <Authors>Yair Chan</Authors>
+    <Company>FactuLink</Company>
+    <Description>SDK oficial de FactuLink para .NET — facturación electrónica CFDI 4.0 (México). Conforme al Anexo 20 del SAT.</Description>
+    <PackageTags>factulink;facturacloud;cfdi;facturacion;sat;mexico;sdk;anexo20;timbrado</PackageTags>
+    <PackageProjectUrl>https://github.com/IYair/fc-sdk-dotnet</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/IYair/fc-sdk-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Copyright>Copyright (c) 2026 Yair Chan and FactuLink contributors</Copyright>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" Condition="Exists('..\..\README.md')" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+    <PackageReference Include="Nullable" Version="1.3.1" PrivateAssets="all" />
+  </ItemGroup>
+
+</Project>
